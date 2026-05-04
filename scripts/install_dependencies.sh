@@ -14,6 +14,6 @@ sudo mkdir -p /etc/wireguard/peers
 sudo chmod 700 /etc/wireguard/peers
 
 echo "--- Cài đặt các thư viện Python cần thiết ---"
-pip3 install pyyaml scapy python-telegram-bot qrcode[pil]
+pip3 install pyyaml scapy python-telegram-bot qrcode[pil] python-dotenv
 
 echo "--- Hoàn tất cài đặt cơ bản ---"

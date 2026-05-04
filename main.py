@@ -6,13 +6,17 @@ from src.wg_manager import WGManager
 from src.database import Database
 from src.sniffer import Sniffer
 import os
+from dotenv import load_dotenv
+
+# Nạp cấu hình từ file .env
+load_dotenv()
 
 # Cấu hình logging
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
-# Thay thế bằng Token và ID của bạn
-BOT_TOKEN = "8470210424:AAGR9of4g8xeze4Zqlx2-dUxdG54PaX3UWQ"
-ADMIN_ID = "957114598" # Điền ID của bạn để có quyền Admin
+# Lấy cấu hình từ biến môi trường
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_ID = os.getenv("ADMIN_ID")
 
 wg = WGManager()
 db = Database()
