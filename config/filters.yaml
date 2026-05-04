@@ -1,0 +1,15 @@
+# Cấu hình bộ lọc capture (BPF Filter)
+# Bạn có thể thêm các rules mới tại đây mà không cần sửa code
+
+filters:
+  - name: "Web Traffic"
+    rule: "tcp port 80 or tcp port 443"
+    enabled: true
+
+  - name: "DNS Traffic"
+    rule: "udp port 53"
+    enabled: false
+
+  - name: "Custom Target"
+    rule: "host 8.8.8.8"
+    enabled: true
